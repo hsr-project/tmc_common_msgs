@@ -20,17 +20,14 @@ string[] weighted_joints
 # the joint is hard to move. If weight < 1.0 the joint is easy to move.
 float64[] weight
 
-# Reference frame id
-string ref_frame_id
-
-# Goal hand poses
-geometry_msgs/Pose[] origin_to_hand_goals
+# Hand goals
+tmc_planning_msgs/HandGoals[] hand_goals_seq
 
 # Probablility to sample from goal tsrs (0.0, 1.0)
 float64 probability_goal_generate
 
-# TSRs for constraions (optional)
-tmc_planning_msgs/TaskSpaceRegion[] constraint_tsrs
+# List of TSRs for constraions (optional)
+tmc_planning_msgs/TaskSpaceRegions[] constraint_tsrs_seq
 
 # Attached Object (optional)
 moveit_msgs/AttachedCollisionObject[] attached_objects
@@ -78,9 +75,6 @@ trajectory_msgs/MultiDOFJointTrajectory base_solution
 
 # Final joint state
 sensor_msgs/JointState joint_state_after_planning
-
-# Final hand poses
-geometry_msgs/Pose origin_to_hand_after_planning
 
 # Return code
 moveit_msgs/MoveItErrorCodes error_code

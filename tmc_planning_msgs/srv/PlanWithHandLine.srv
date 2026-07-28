@@ -20,17 +20,8 @@ string[] weighted_joints
 # the joint is hard to move. If weight < 1.0 the joint is easy to move.
 float64[] weight
 
-# Line axis from origin frame
-geometry_msgs/Vector3 axis
-
-# Origin of line axis is global or local true: local false: global
-bool local_origin_of_axis
-
-# Reference hand frame id
-string ref_frame_id
-
-# Goal value[m] It must be postive real.
-float64 goal_value
+# Goal conditions
+tmc_planning_msgs/LinearConstraint[] goals
 
 # Probablility to sample from goal tsrs
 float64 probability_goal_generate
@@ -81,9 +72,6 @@ trajectory_msgs/MultiDOFJointTrajectory base_solution
 
 # Final joint state
 sensor_msgs/JointState joint_state_after_planning
-
-# Final hand poses
-geometry_msgs/Pose origin_to_hand_after_planning
 
 # Return code
 moveit_msgs/MoveItErrorCodes error_code

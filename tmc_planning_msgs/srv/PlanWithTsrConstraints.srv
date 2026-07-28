@@ -35,11 +35,11 @@ geometry_msgs/Pose[] goal_basejoint_to_bases
 # TSRs for start sampling
 tmc_planning_msgs/TaskSpaceRegion[] start_tsrs
 
-# TSRs for goal sampling
-tmc_planning_msgs/TaskSpaceRegion[] goal_tsrs
+# List of TSRs for goal sampling
+tmc_planning_msgs/TaskSpaceRegions[] goal_tsrs_seq
 
-# TSRs for constraions
-tmc_planning_msgs/TaskSpaceRegion[] constraint_tsrs
+# List of TSRs for constraions
+tmc_planning_msgs/TaskSpaceRegions[] constraint_tsrs_seq
 
 # Probablility to sample from start tsrs
 float64 probability_start_generate
