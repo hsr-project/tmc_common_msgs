@@ -26,8 +26,8 @@ tmc_planning_msgs/JointPosition[] goal_joint_states
 # The goal robot pose
 geometry_msgs/Pose[] goal_basejoint_to_bases
 
-# TSRs for constraions (optional)
-tmc_planning_msgs/TaskSpaceRegion[] constraint_tsrs
+# List of TSRs for constraions (optional)
+tmc_planning_msgs/TaskSpaceRegions[] constraint_tsrs_seq
 
 # Attached Object (optional)
 moveit_msgs/AttachedCollisionObject[] attached_objects

@@ -1,5 +1,8 @@
 # This message describe TSR(Task Space Region)
 
+# Name of origin frame
+string origin_frame_id
+
 # Name of end effector frame
 string end_frame_id
 
