@@ -7,10 +7,6 @@ Changelog for package tmc_planning_msgs
 * Migration to ROS2 jazzy
 * Contributors: Shigeo Tsuduki
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Changelog for package tmc_planning_msgs
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 2.2.0 (2025-12-04)
 -------------------
 * Adjust interfaces to remove robot-specific dependencies.
@@ -33,4 +29,3 @@ Changelog for package tmc_planning_msgs
 -------------------
 * Initial release
 * Contributors: Keisuke Takeshita, Koji Terada, Yuta Watanabe
-
